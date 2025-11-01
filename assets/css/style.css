@@ -1,9 +1,7 @@
-* {
-  outline: 1px dashed;
-}
-
 body {
   --blue600: hsl(185, 75%, 39%);
+  --gray500: hsl(227, 10%, 46%);
+  --navy950: hsl(229, 23%, 23%);
   font-family: 'Kumbh Sans', sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
@@ -12,20 +10,21 @@ body {
   font-size: 18px;
   overflow: hidden;
   background-color: var(--blue600);
+  color: var(--gray500);
 }
 
-body > img {
+.bg-pattern {
   min-width: 100svh;
 }
 
-.top-bg-pattern {
+.bg-pattern.top {
   position: absolute;
   right: 50svw;
   bottom: 50svh;
   z-index: 0;
 }
 
-.bottom-bg-pattern {
+.bg-pattern.bottom {
   position: absolute;
   z-index: 0;
   top: 50svh;
@@ -36,13 +35,74 @@ body > img {
   z-index: 1;
   max-width: 375px;
   margin: auto;
-  padding: 1rem;
+  padding: 12px;
   position: absolute;
   top: 0px;
   left: 0px;
   bottom: 0px;
   right: 0px;
   width: fit-content;
-  background-color: yellow;
-  max-height: 25rem;
+  height: fit-content;
+}
+
+article {
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.person-info {
+  text-align: center;
+}
+
+.person-img {
+  border-radius: 50%;
+  border: 6px solid white;
+  position: relative;
+  top: -55px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.name-age {
+  margin-bottom: 6px;
+  margin-top: -40px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.place {
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 1.25rem 0rem;
+}
+
+.stats strong {
+  display: block;
+}
+
+.stats p {
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+hr {
+  height: 1px;
+  border: none;
+  background-color: hsl(227, 10%, 85%);
+}
+
+strong {
+  font-size: 18px;
+  color: var(--navy950);
+}
+
+p {
+  font-size: 12px;
 }
