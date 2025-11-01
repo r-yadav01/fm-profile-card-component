@@ -15,6 +15,11 @@ body {
 
 .bg-pattern {
   min-width: 100svh;
+  /* because the width is variable it will change with the viewport's width that's why I have to use svh (height) */
+
+  /* but I still don't got what is happening when i put its min-width: 100svh does the image got extended to match the viewport height but then why is it not extending */
+
+  /* and why is it only working with `min-width` and not with `width`? */
 }
 
 .bg-pattern.top {
